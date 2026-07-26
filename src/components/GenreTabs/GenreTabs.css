@@ -1,0 +1,96 @@
+.genre-tabs{
+    max-width:1240px;
+    margin:28px auto;
+    padding:0 32px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    padding-inline:clamp(140px,4vw,56px);
+}
+
+.genre-btn{
+
+    border:none;
+    background:#2b2b2b;
+    color:#d1d5db;
+    padding:8px 18px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.genre-btn:hover{
+    background:#3a3a3a;
+}
+
+.genre-btn.active{
+    background:#e50914;
+    color:white;
+}
+
+@media (max-width:1200px){
+    .genre-tabs{
+        padding-inline:32px;
+        gap:9px;
+    }
+    .genre-btn{
+        font-size:13px;
+        padding:8px 16px;
+    }
+}
+
+@media (max-width:992px){
+    .genre-tabs{
+        padding-inline:24px;
+        gap:8px;
+    }
+    .genre-btn{
+        font-size:12px;
+        padding:7px 14px;
+    }
+}
+
+@media (max-width:768px){
+    .genre-tabs{
+        padding-inline:18px;
+        gap:8px;
+        margin:22px auto;
+    }
+    .genre-btn{
+        font-size:11px;
+        padding:6px 12px;
+    }
+}
+
+@media (max-width:576px){
+    .genre-tabs{
+        padding-inline:16px;
+        gap:7px;
+    }
+    .genre-btn{
+        font-size:10px;
+    padding:6px 10px;
+}
+}
+
+@media (max-width:480px){
+    .genre-tabs{
+        padding-inline:14px;
+        gap:6px;
+    }
+    .genre-btn{
+        font-size:9px;
+    padding:5px 9px;
+}
+}
+
+@media (max-width:360px){
+    .genre-tabs{
+        padding-inline:12px;
+        gap:5px;
+    }
+    .genre-btn{
+        font-size:8px;
+        padding:5px 8px;
+    }
+}

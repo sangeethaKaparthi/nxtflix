@@ -1,0 +1,66 @@
+.watch-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 24px;
+  color: white;
+}
+
+.watch-container-heading {
+    font-weight: 800;
+    font-size: 28px;
+    padding-inline:clamp(58px,4vw,56px);
+}
+
+.watch-grid {
+  max-width: 940px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  padding-inline:clamp(58px,4vw,56px);
+  gap: 16px;
+  margin-top: 10px;
+}
+
+@media (max-width: 1200px) {
+  .watch-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .watch-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .watch-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .watch-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.empty-watch {
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.empty-watch p {
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+.browse-btn {
+  background: #E50914;
+  color: white;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 4px;
+}
